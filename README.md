@@ -1,5 +1,4 @@
-![siam205's Stats](https://github-readme-stats.vercel.app/api?username=siam205&theme=nightowl&show_icons=true&hide_border=true&count_private=true)
-![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=siam205&theme=tokyonight)
+[![siam205's GitHub Stats](https://www.githubstats.tech/api/card?username=siam205&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 <!--## Hi there 👋
 
